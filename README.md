@@ -1,6 +1,6 @@
 ![Jose Fco Hernandez — Human by nature. Augmented by AI.](assets/core.svg)
 
-![Director of Technology with 20+ years of experience. From embedded systems, IoT and critical infrastructure to agentic software development.](assets/terminal.svg)
+![Director of Technology with 20+ years of experience. From embedded systems, IoT and critical infrastructure to agentic software development.](assets/whoami.svg)
 
 For more than two decades, I’ve helped companies transform how they operate by rethinking the architecture of the systems they rely on. My roots are in embedded systems, IoT and critical infrastructure. Today, I’m exploring how **agentic AI** changes the way we build software.
 

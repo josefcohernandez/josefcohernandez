@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="172" viewBox="0 0 1000 172">
 <style>
 text{font:20px monospace;fill:#e2edf9}.green{fill:#51ffca}
+#mask{transform:translateX(386px)}
 @media(prefers-reduced-motion:no-preference){
 #mask{animation:type 12s steps(30) infinite}
 @keyframes type{0%,5%{transform:translateX(0)}65%,95%{transform:translateX(386px)}100%{transform:translateX(0)}}
