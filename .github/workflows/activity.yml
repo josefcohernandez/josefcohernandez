@@ -14,7 +14,7 @@ jobs:
         shell: bash
         run: |
           curl -fsSL -H "Accept-Language: en" --retry 3 https://github.com/users/josefcohernandez/contributions | python3 scripts/activity.py
-          git add assets/activity.svg
+          git add assets/radar.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

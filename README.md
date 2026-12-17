@@ -24,7 +24,7 @@ Both courses are in Spanish. **¿Qué parte de tu trabajo te gustaría delegar a
 
 ## `03` / Activity radar
 
-[![GitHub contributions over 52 weeks, with active days, streaks and weekly totals.](assets/activity.svg)](https://github.com/josefcohernandez?tab=repositories)
+[![GitHub contributions over 52 weeks, with active days, streaks and weekly totals.](assets/radar.svg)](https://github.com/josefcohernandez?tab=repositories)
 
 Weeks run clockwise from the top. Rings go from Monday at the center to Sunday at the edge. Larger, brighter dots mean more contributions. Updated weekly.
 
