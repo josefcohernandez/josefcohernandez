@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="172" viewBox="0 0 1000 172">
+<style>
+text{font:20px monospace;fill:#e2edf9}.green{fill:#51ffca}
+@media(prefers-reduced-motion:no-preference){
+#mask{animation:type 12s steps(30) infinite}
+@keyframes type{0%,5%{transform:translateX(0)}65%,95%{transform:translateX(386px)}100%{transform:translateX(0)}}
+#cursor{animation:blink 1s steps(2) infinite}@keyframes blink{to{opacity:0}}
+}
+</style>
+<rect width="1000" height="172" rx="14" fill="#080f1c"/>
+<text x="30" y="40"><tspan class="green">❯</tspan> whoami</text>
+<text x="30" y="78">I build software with AI agents and teach what I learn in Spanish.</text>
+<text x="30" y="113" fill="#a3b8cd">Current interests: MCP, developer tools and self-hosted infrastructure.</text>
+<text x="30" y="149" class="green">❯ git commit -m "It works locally"</text>
+<g id="mask"><rect x="53" y="125" width="450" height="35" fill="#080f1c"/><rect id="cursor" x="55" y="131" width="11" height="22" fill="#51ffca"/></g>
+</svg>
