@@ -1,6 +1,10 @@
 ![Jose Fco Hernandez — Human by nature. Augmented by AI.](assets/core.svg)
 
-![I build software with AI agents and teach what I learn in Spanish. I’m interested in MCP, developer tools and self-hosted infrastructure.](assets/terminal.svg)
+![Director of Technology with 20+ years of experience. From embedded systems, IoT and critical infrastructure to agentic software development.](assets/terminal.svg)
+
+For more than two decades, I’ve helped companies transform how they operate by rethinking the architecture of the systems they rely on. My roots are in embedded systems, IoT and critical infrastructure. Today, I’m exploring how **agentic AI** changes the way we build software.
+
+I see a bigger opportunity than writing more code faster. **We can design autonomous systems that reason through complex problems, learn from each run and correct their own mistakes.** I believe the companies that master this approach in 2026 will lead their industries.
 
 ## `01` / Open courses
 
@@ -18,8 +22,10 @@ Both courses are in Spanish. **¿Qué parte de tu trabajo te gustaría delegar a
 **Code** · Python · Go · Shell<br>
 **Homelab** · Docker · Traefik · [Vault](https://github.com/josefcohernandez/vault-self-hosted)
 
-## `03` / GitHub activity
+## `03` / Activity radar
 
-[![Contribution levels over the last 52 weeks. Brighter cells indicate more activity.](assets/activity.svg)](https://github.com/josefcohernandez?tab=repositories)
+[![GitHub contributions over 52 weeks, with active days, streaks and weekly totals.](assets/activity.svg)](https://github.com/josefcohernandez?tab=repositories)
+
+Weeks run clockwise from the top. Rings go from Monday at the center to Sunday at the edge. Larger, brighter dots mean more contributions. Updated weekly.
 
 <!-- Achievement unlocked: you reviewed the source before trusting the agent. -->
